@@ -1,0 +1,9 @@
+kokoro>=0.4.0
+gradio
+torch
+torchaudio
+numpy
+soundfile
+phonemizer-fork
+scipy
+pydub
